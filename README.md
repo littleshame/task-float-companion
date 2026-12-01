@@ -1,6 +1,6 @@
 # task-float-companion
 
-DeepSeek Harness 任务悬浮窗的桌面端：一个零依赖（只用 Python 标准库 + tkinter）的置顶小窗，由 `dsh-task-float` 插件通过 stdin/stdout 的 NDJSON 协议驱动。
+DeepSeek Harness 任务悬浮窗的桌面端：一个零依赖（只用 Python 标准库 + tkinter）的置顶小窗，由 [dsh-task-float](https://github.com/littleshame/dsh-task-float) 插件通过 stdin/stdout 的 NDJSON 协议驱动。
 
 - 按工作区分组；已完成未查看的任务排在最前，其次是等待确认、仍在运行。
 - 状态由形状承载：绿色对勾 / 琥珀色圆点 / 灰色细环，不只依赖颜色。
